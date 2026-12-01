@@ -14,4 +14,4 @@ More documentation is always welcome, if you have any ideas for anything more wh
 
 ## Formatting
 
-[Treefmt](https://github.com/numtide/treefmt-nix) has been setup for this repo to keep code styling clean and git diffs as small as possible, it is checked for automatically, but please remember to run `nix fmt` before making a pull request.
+[Treefmt](https://github.com/numtide/treefmt) has been setup for this repo to keep code styling clean and git diffs as small as possible, it is checked for automatically, but please remember to run `nix fmt` before making a pull request.
